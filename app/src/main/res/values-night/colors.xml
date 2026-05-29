@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="theme_background">#000000</color>
+    <color name="theme_surface">#121212</color>
+    <color name="theme_text_primary">#FFFFFF</color>
+    <color name="theme_text_secondary">#AAAAAA</color>
+    <color name="theme_card_background">#1E1E1E</color>
+    <color name="theme_divider">#333333</color>
+</resources>

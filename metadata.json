@@ -1,0 +1,8 @@
+{
+  "name": "AeroSPEC",
+  "description": "A digital reference guide for Yamaha Aerox v3 owners to identify 100% compatible parts and modifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

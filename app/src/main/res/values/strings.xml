@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">AeroSpec</string>
+    <string name="subtitle">BATANGAS V3 CATALOG</string>
+    <string name="search_hint">Search V3 parts (e.g. YSS Shocks)</string>
+    <string name="verified_count">1,240</string>
+    <string name="verified_label">VERIFIED</string>
+    <string name="brands_count">15</string>
+    <string name="brands_label">BRANDS</string>
+    <string name="unit_v3">V3</string>
+    <string name="unit_label">UNIT</string>
+    <string name="categories_title">CATEGORIES</string>
+    <string name="cat_engine">Engine</string>
+    <string name="cat_engine_count">142 Items</string>
+    <string name="cat_body">Body</string>
+    <string name="cat_body_count">285 Items</string>
+    <string name="cat_performance">Performance</string>
+    <string name="cat_performance_count">96 Items</string>
+    <string name="cat_accessories">Accessories</string>
+    <string name="cat_accessories_count">124 Items</string>
+    <string name="recently_verified">RECENTLY VERIFIED</string>
+    <string name="see_all">SEE ALL</string>
+    <string name="v3_compatible">V3 COMPATIBLE</string>
+    <string name="v1_v2_warning">V1/V2 parts often have different bolt patterns. Always check the V3 Verified badge before purchasing.</string>
+</resources>

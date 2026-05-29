@@ -1,0 +1,13 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.AeroSpec" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Semantic theme mapping -->
+        <item name="android:windowBackground">@color/theme_background</item>
+        <item name="colorSurface">@color/theme_surface</item>
+        <item name="colorOnSurface">@color/theme_text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/theme_text_secondary</item>
+        <item name="colorPrimary">@color/accent_cyan</item>
+    </style>
+
+    <style name="Theme.AeroSpec" parent="Base.Theme.AeroSpec" />
+</resources>
